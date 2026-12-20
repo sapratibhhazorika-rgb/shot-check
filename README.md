@@ -69,7 +69,7 @@ Then ask: **"Run a shot check on this."**
 
 ## Who made this
 
-I am Sapratibh (Ron) Hazorika, a film and video editor in Mumbai. For 10+ years I have cut films, TV shows, trailers and promos. Now I test AI video the way an editor would: same shot, one line changed, then I measure what comes back. I post the numbers, the ones that fail too.
+I am Sapratibh (Ron) Hazorika, a film and video editor in Mumbai. For 10+ years I have cut film trailers and promos. Now I test AI video the way an editor would: same shot, one line changed, then I measure what comes back. I post the numbers, the ones that fail too.
 
 - LinkedIn: https://www.linkedin.com/in/sapratibh-hazorika-7b5272164/
 - Picture Lock AI, Early Access, free: https://whop.com/picture-lock/early-access-8e-a734/
