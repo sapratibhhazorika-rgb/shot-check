@@ -72,6 +72,8 @@ In the Claude app: zip the folder `skills/shot-check` and add it as a skill.
 
 Then ask: **"Run a shot check on this."**
 
+If Shot Check saved you credits, a star on this page helps other editors find it.
+
 ## Honest limits
 
 - Most tests were one take. Read "one take" as "it worked once".
