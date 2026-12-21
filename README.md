@@ -60,6 +60,12 @@ With the skills CLI. It works with Claude Code, Codex, Cursor, Gemini CLI and ot
 npx skills add sapratibhhazorika-rgb/shot-check
 ```
 
+In Claude Code, as a plugin (Claude Code 2.1.275 or later):
+
+```
+/plugin install shot-check --marketplace sapratibhhazorika-rgb/shot-check
+```
+
 By hand: copy the folder `skills/shot-check` into your agent's skills folder. For Claude Code that is `~/.claude/skills/`.
 
 In the Claude app: zip the folder `skills/shot-check` and add it as a skill.

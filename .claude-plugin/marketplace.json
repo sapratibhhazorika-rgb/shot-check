@@ -1,0 +1,20 @@
+{
+  "name": "shot-check",
+  "owner": {
+    "name": "Sapratibh (Ron) Hazorika",
+    "url": "https://github.com/sapratibhhazorika-rgb"
+  },
+  "metadata": {
+    "description": "Shot Check by Picture Lock AI: tested checks to run before you spend credits on AI video.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "shot-check",
+      "source": "./",
+      "description": "Ten checks to run before you spend credits on an AI video shot. Tested on real clips by a film editor. Makes no video and spends no credits.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

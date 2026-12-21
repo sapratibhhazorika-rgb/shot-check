@@ -1,0 +1,13 @@
+{
+  "name": "shot-check",
+  "version": "1.0.0",
+  "description": "Ten checks to run before you spend credits on an AI video shot. Tested on real clips by a film editor. Makes no video and spends no credits.",
+  "author": {
+    "name": "Sapratibh (Ron) Hazorika",
+    "url": "https://github.com/sapratibhhazorika-rgb"
+  },
+  "homepage": "https://github.com/sapratibhhazorika-rgb/shot-check",
+  "repository": "https://github.com/sapratibhhazorika-rgb/shot-check",
+  "license": "MIT",
+  "keywords": ["ai-video", "video-prompts", "seedance", "short-drama", "filmmaking", "video-editing"]
+}
