@@ -9,5 +9,16 @@
   "homepage": "https://github.com/sapratibhhazorika-rgb/shot-check",
   "repository": "https://github.com/sapratibhhazorika-rgb/shot-check",
   "license": "MIT",
-  "keywords": ["ai-video", "video-prompts", "seedance", "short-drama", "filmmaking", "video-editing"]
+  "keywords": [
+    "ai-video",
+    "video-prompts",
+    "seedance",
+    "short-drama",
+    "filmmaking",
+    "video-editing"
+  ],
+  "displayName": "Shot Check",
+  "privacyPolicyUrl": "https://github.com/sapratibhhazorika-rgb/shot-check/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/sapratibhhazorika-rgb/shot-check/issues",
+  "documentationUrl": "https://github.com/sapratibhhazorika-rgb/shot-check#readme"
 }
