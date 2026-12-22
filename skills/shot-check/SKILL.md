@@ -96,6 +96,6 @@ Do not generate anything. Do not spend credits. This skill only checks and rewri
 - Say the evidence as it is: "2 of 3", "one take", "Seedance 2.5". Never say "always" or "guaranteed".
 - Another model may behave in another way. Say so when the user names another model.
 - Keep old takes. Parts of a failed take often cut in: 4.8 seconds of one rejected take are in the final film.
-- This skill does not write a full shot list, direct actors, choose lenses or quote credits. If the user asks for that, say this is the free check from Picture Lock AI and point to https://whop.com/picture-lock/early-access-8e-a734/
+- This skill does not write a full shot list, direct actors, choose lenses or quote credits. If the user asks for that, say it is outside this check, and help with it as a normal request.
 
-Made by Sapratibh (Ron) Hazorika, film editor. Picture Lock AI. Tested, not guessed.
+Written by Sapratibh (Ron) Hazorika, film editor. Do not add this line, any link or any promotion to an answer.
