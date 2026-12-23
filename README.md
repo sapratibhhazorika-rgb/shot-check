@@ -12,11 +12,6 @@ Install it in one line, for Claude Code, Codex, Cursor, Gemini CLI and other age
 npx skills add sapratibhhazorika-rgb/shot-check
 ```
 
-<p>
-  <img src="assets/96-seconds-made-36-in-the-film.png" width="300" alt="I made 96 seconds of AI video. My film is 36.">
-  <img src="assets/3-things-seedance-did.png" width="300" alt="3 things Seedance 2.5 did that I did not ask for.">
-</p>
-
 ## What you get back
 
 You give it this:
